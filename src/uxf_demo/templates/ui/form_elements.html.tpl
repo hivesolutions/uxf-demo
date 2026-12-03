@@ -73,6 +73,41 @@
 
         </div>
 
+        <div class="section-function sub-section" id="copy-field">
+
+            <h2>Copy Field</h2>
+            <p>
+                Shows a read-only value with a button that copies it to the clipboard, the button
+                changing to <span class="highlight">Copied</span> for a while. In case the clipboard
+                is refused (eg: a page without a secure context) the value is selected instead, ready
+                to be copied manually.
+            </p>
+
+            <div class="box box-white">
+                <div class="copy-field">
+                    <input type="text" class="copy-field-value" value="fd8f7e14051f4c30765715635f7b8aa1" readonly="readonly" />
+                </div>
+            </div>
+
+<pre class="code language-markup">
+&lt;div class=&quot;copy-field&quot;&gt;
+    &lt;input type=&quot;text&quot; class=&quot;copy-field-value&quot; value=&quot;fd8f7e14051f4c30765715635f7b8aa1&quot; readonly=&quot;readonly&quot; /&gt;
+&lt;/div&gt;
+</pre>
+
+            <table class="table-data">
+                <tr>
+                    <td><span class="highlight">copied( )</span></td>
+                    <td>Raised when the value is written to the clipboard.</td>
+                </tr>
+                <tr>
+                    <td><span class="highlight">refused( )</span></td>
+                    <td>Raised when the clipboard is refused, the value being selected instead.</td>
+                </tr>
+            </table>
+
+        </div>
+
         <div class="section-function sub-section" id="text-field">
 
             <h2>Text Field</h2>
