@@ -79,8 +79,8 @@
             <p>
                 Shows a read-only value with a button that copies it to the clipboard, the button
                 changing to <span class="highlight">Copied</span> for a while. In case the clipboard
-                is refused (eg: a page without a secure context) the value is selected instead, ready
-                to be copied manually.
+                is refused (eg: a page without a secure context) the copy command of the browser is
+                used, and in case it fails too the value is selected instead, ready to be copied manually.
             </p>
 
             <div class="box box-white">
@@ -98,11 +98,11 @@
             <table class="table-data">
                 <tr>
                     <td><span class="highlight">copied( )</span></td>
-                    <td>Raised when the value is written to the clipboard.</td>
+                    <td>Raised when the value is copied, by the clipboard or by the copy command.</td>
                 </tr>
                 <tr>
                     <td><span class="highlight">refused( )</span></td>
-                    <td>Raised when the clipboard is refused, the value being selected instead.</td>
+                    <td>Raised when both the clipboard and the copy command fail, the value being selected instead.</td>
                 </tr>
             </table>
 
