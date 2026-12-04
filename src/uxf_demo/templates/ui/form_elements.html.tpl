@@ -81,6 +81,8 @@
                 changing to <span class="highlight">Copied</span> for a while. In case the clipboard
                 is refused (eg: a page without a secure context) the copy command of the browser is
                 used, and in case it fails too the value is selected instead, ready to be copied manually.
+                The time the button reads <span class="highlight">Copied</span> is set with the
+                <span class="highlight">data-timeout</span> attribute of the field (2000 milliseconds by default).
             </p>
 
             <div class="box box-white">
